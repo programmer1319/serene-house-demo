@@ -1,0 +1,122 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "slug": "garden-king",
+      "name": "Garden King",
+      "type": "King",
+      "capacity": 2,
+      "nightly_cents": 14500,
+      "area": 32,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Garden",
+        "AC"
+      ],
+      "image": "hero",
+      "description": "Sunlight through arched doors, cool linen and a private garden terrace. A restful hideaway for two, with a king bed and rain shower."
+    },
+    {
+      "id": 2,
+      "slug": "veranda-suite",
+      "name": "Veranda Suite",
+      "type": "Suite",
+      "capacity": 2,
+      "nightly_cents": 21500,
+      "area": 48,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Garden",
+        "Bathtub",
+        "AC"
+      ],
+      "image": "suite",
+      "description": "A generous suite with handcrafted teak furniture, a deep soaking bath and your own veranda overlooking the courtyard."
+    },
+    {
+      "id": 3,
+      "slug": "courtyard-twin",
+      "name": "Courtyard Twin",
+      "type": "Twin",
+      "capacity": 2,
+      "nightly_cents": 12500,
+      "area": 28,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "AC"
+      ],
+      "image": "twin",
+      "description": "Two comfortable single beds, soft cotton bedding and tranquil courtyard views. Thoughtful comfort for friends travelling together."
+    },
+    {
+      "id": 4,
+      "slug": "family-retreat",
+      "name": "Family Retreat",
+      "type": "Family",
+      "capacity": 4,
+      "nightly_cents": 26500,
+      "area": 58,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Garden",
+        "AC"
+      ],
+      "image": "family",
+      "description": "Room to reconnect. A king bed and two single beds, a spacious sitting area and a terrace made for unhurried family mornings."
+    },
+    {
+      "id": 5,
+      "slug": "palm-suite",
+      "name": "Palm Suite",
+      "type": "Suite",
+      "capacity": 3,
+      "nightly_cents": 23500,
+      "area": 52,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Bathtub",
+        "AC"
+      ],
+      "image": "suite",
+      "description": "Framed by palms, this upper-floor suite has a king bed, a daybed and a generous bath. An intimate setting for a longer island stay."
+    },
+    {
+      "id": 6,
+      "slug": "terrace-king",
+      "name": "Terrace King",
+      "type": "King",
+      "capacity": 2,
+      "nightly_cents": 16500,
+      "area": 36,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Garden",
+        "AC"
+      ],
+      "image": "hero",
+      "description": "An airy king room opening onto a sheltered terrace. Enjoy Ceylon tea, a quiet book and the soft sounds of the garden."
+    }
+  ],
+  "offers": [
+    {
+      "code": "LINGER",
+      "title": "Stay a little longer",
+      "description": "Save 15% on the room rate when you stay five nights or more.",
+      "percent": 15,
+      "min_nights": 5
+    },
+    {
+      "code": "SLOWDAYS",
+      "title": "Three nights, more possibility",
+      "description": "Make time for the coast with 10% off stays of three nights or more.",
+      "percent": 10,
+      "min_nights": 3
+    }
+  ]
+}

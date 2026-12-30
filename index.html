@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-beasties-container>
+  <head>
+    <meta charset="utf-8">
+    <title>Serene House — Interactive portfolio demo</title>
+    <meta name="robots" content="noindex, nofollow">
+    <base href="/serene-house-demo/" />
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="A welcoming garden guesthouse. Thoughtfully designed rooms, fresh flavours, and space to slow down.">
+    <meta name="theme-color" content="#f7f5ef">
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("serene-theme") ||
+          (matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+    <link rel="icon" href="/serene-house-demo/favicon.webp" type="image/webp">
+  <style>:root{--bg:#f8f6f0;--surface:#fffefa;--soft:#eeeee5;--ink:#2d372c;--muted:#686c60;--accent:#68704e;--gold:#826237;--line:#dbddd1;--button:#414e3c;--on-button:#fffdf6;--error:#a2372b;--shadow:0 14px 44px #26301f0c;--serif:"Cormorant Garamond", Georgia, serif;--sans:"DM Sans", Arial, sans-serif;color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.75}@media(max-width:600px){body{font-size:13px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}:root{--theme-duration:.56s;--motion-duration:.26s;--ease:cubic-bezier(.2, .7, .2, 1)}body{background-image:radial-gradient(ellipse at 3% 23%,color-mix(in srgb,var(--gold) 5%,transparent),transparent 46%),radial-gradient(ellipse at 97% 64%,color-mix(in srgb,var(--accent) 5%,transparent),transparent 42%)}body{transition:background-color var(--theme-duration) var(--ease),color var(--theme-duration) var(--ease),border-color var(--theme-duration) var(--ease),box-shadow var(--theme-duration) var(--ease)}@media(prefers-reduced-motion:reduce){:root{--theme-duration:0ms;--motion-duration:0ms}*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style><link rel="stylesheet" href="styles-UE7RKYLH.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles-UE7RKYLH.css"></noscript></head>
+  <body>
+    <app-root></app-root>
+  <link rel="modulepreload" href="chunk-62JBY23G.js"><link rel="modulepreload" href="chunk-KTU5FGK5.js"><link rel="modulepreload" href="chunk-KFR5A33A.js"><link rel="modulepreload" href="chunk-MX56Q62Y.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-EK3WSR7G.js" type="module"></script></body>
+</html>
+
